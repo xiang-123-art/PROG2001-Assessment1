@@ -1,0 +1,17 @@
+# 核心排除：你要求不上传的Library文件夹
+/Library/
+
+# Unity项目其他标准排除项（避免上传无用冗余文件，不影响你的作业内容）
+/Logs/
+/Temp/
+/Obj/
+/Build/
+/Builds/
+/UserSettings/
+/*.csproj
+/*.sln
+/*.suo
+/*.user
+/*.pidb
+/*.booproj
+.DS_Store
